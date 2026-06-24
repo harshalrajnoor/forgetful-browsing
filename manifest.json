@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Forgetful Browsing",
+  "version": "1.0",
+  "description": "Automatically wipes browsing data for specific domains when their last tab is closed.",
+  "permissions": [
+    "storage",
+    "cookies",
+    "browsingData",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
